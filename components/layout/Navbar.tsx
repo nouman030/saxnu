@@ -4,6 +4,7 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useEffect, useId, useRef, useState } from "react";
 import { ArrowUpRight, Menu, X } from "lucide-react";
+import { SaxnuMark } from "@/components/brand/SaxnuMark";
 
 const NAV_LINKS = [
   { id: "system", label: "System", hash: "#system" },
@@ -92,9 +93,10 @@ export function Navbar() {
         >
           <Link
             href={isHome ? "#system" : "/"}
-            className="wordmark inline-flex min-h-[38px] items-center px-1 text-[13px] text-primary transition-opacity duration-300 hover:opacity-80 md:mr-2 md:text-sm"
+            className="wordmark inline-flex min-h-[38px] items-center gap-2 px-1 text-[13px] text-primary transition-opacity duration-300 hover:opacity-80 md:mr-2 md:text-sm"
           >
-            SAXNU
+            <SaxnuMark className="h-[18px] w-[18px] shrink-0" />
+            <span>SAXNU</span>
           </Link>
 
           <span
