@@ -1,0 +1,35 @@
+[
+  {
+    "slug": "air-13",
+    "name": "SAXNU Air 13",
+    "tag": "LIGHT, EVERYDAY",
+    "image": "/images/side-profile.webp",
+    "basePrice": 99900,
+    "colors": [{ "id": "graphite", "label": "Graphite", "delta": 0 }, { "id": "silver", "label": "Silver", "delta": 0 }],
+    "memory": [{ "id": "8", "label": "8GB", "delta": 0 }, { "id": "16", "label": "16GB", "delta": 10000 }],
+    "storage": [{ "id": "256", "label": "256GB", "delta": 0 }, { "id": "512", "label": "512GB", "delta": 8000 }],
+    "specs": { "weight": "1.18 kg", "battery": "22H", "processor": "12-Core Matrix", "display": "13.6\" OLED" }
+  },
+  {
+    "slug": "pro-14",
+    "name": "SAXNU Pro 14",
+    "tag": "FLAGSHIP",
+    "image": "/images/hero-laptop.png",
+    "basePrice": 149900,
+    "colors": [{ "id": "graphite", "label": "Graphite", "delta": 0 }, { "id": "silver", "label": "Silver", "delta": 0 }],
+    "memory": [{ "id": "16", "label": "16GB", "delta": 0 }, { "id": "32", "label": "32GB", "delta": 10000 }],
+    "storage": [{ "id": "512", "label": "512GB", "delta": 0 }, { "id": "1024", "label": "1TB", "delta": 8000 }],
+    "specs": { "weight": "1.45 kg", "battery": "20H", "processor": "16-Core Matrix", "display": "14.2\" 120Hz OLED" }
+  },
+  {
+    "slug": "studio-16",
+    "name": "SAXNU Studio 16",
+    "tag": "CREATIVE STUDIO",
+    "image": "/images/front-studio.webp",
+    "basePrice": 219900,
+    "colors": [{ "id": "graphite", "label": "Graphite", "delta": 0 }],
+    "memory": [{ "id": "32", "label": "32GB", "delta": 0 }, { "id": "64", "label": "64GB", "delta": 20000 }],
+    "storage": [{ "id": "1024", "label": "1TB", "delta": 0 }, { "id": "2048", "label": "2TB", "delta": 20000 }],
+    "specs": { "weight": "1.88 kg", "battery": "18H", "processor": "24-Core Matrix Max", "display": "16.2\" 120Hz Mini-LED" }
+  }
+]
