@@ -49,17 +49,17 @@ export function CompareMatrix() {
   return (
     <section
       id="compare"
-      className="relative z-20 w-full scroll-mt-24 border-t border-white/[0.06] py-24 md:py-32"
+      className="relative z-20 w-full scroll-mt-24 overflow-visible border-t border-white/[0.06] py-24 md:py-32"
     >
-      <div className="saxnu-frame">
+      <div className="saxnu-frame overflow-visible">
         {/* Header */}
-        <div className="flex flex-col justify-between gap-6 lg:flex-row lg:items-end">
-          <div className="max-w-[660px]">
+        <div className="flex flex-col justify-between gap-6 overflow-visible lg:flex-row lg:items-end">
+          <div className="max-w-[660px] overflow-visible pl-6 md:pl-10">
             <div className="flex items-center gap-2.5">
               <span className="font-mono text-xs text-crimson" aria-hidden="true">
                 +
               </span>
-              <span className="type-label text-secondary">
+              <span className="type-label text-[#9898A3]">
                 05 / COMPARE THE LINEUP
               </span>
             </div>
@@ -67,7 +67,7 @@ export function CompareMatrix() {
               SPEC FOR SPEC.
             </h2>
           </div>
-          <p className="body-copy max-w-[42ch] text-[15px] leading-relaxed text-secondary md:text-base">
+          <p className="body-copy max-w-[42ch] text-[15px] leading-relaxed text-[#9898A3] md:text-base">
             Three distinct thermal envelopes sharing the same single-billet obsidian architecture.
           </p>
         </div>
@@ -90,7 +90,7 @@ export function CompareMatrix() {
                   scope="col"
                   className="w-[18%] border-r border-white/[0.08] px-5 py-6 align-bottom"
                 >
-                  <span className="type-label text-[11px] text-secondary">
+                  <span className="type-label text-[11px] text-[#9898A3]">
                     SYSTEM SPEC
                   </span>
                 </th>
@@ -115,7 +115,7 @@ export function CompareMatrix() {
                       ) : null}
 
                       <div className="flex items-center justify-between gap-2">
-                        <span className="type-label text-[10px] text-secondary">
+                        <span className="type-label text-[10px] text-[#9898A3]">
                           {product.tag}
                         </span>
                         {isFlagship ? (
@@ -146,7 +146,7 @@ export function CompareMatrix() {
                 >
                   <th
                     scope="row"
-                    className="type-label border-r border-white/[0.08] px-5 py-4 text-[11px] text-secondary"
+                    className="type-label border-r border-white/[0.08] px-5 py-4 text-[11px] text-[#9898A3]"
                   >
                     {row.label}
                   </th>
@@ -174,7 +174,7 @@ export function CompareMatrix() {
               <tr className="border-t border-white/[0.08]">
                 <th
                   scope="row"
-                  className="type-label border-r border-white/[0.08] px-5 py-6 text-[11px] text-secondary"
+                  className="type-label border-r border-white/[0.08] px-5 py-6 text-[11px] text-[#9898A3]"
                 >
                   BUILD
                 </th>

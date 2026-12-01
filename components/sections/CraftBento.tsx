@@ -173,7 +173,7 @@ export function CraftBento() {
                 <span className="font-mono text-xs text-crimson" aria-hidden="true">
                   +
                 </span>
-                <span className="type-label text-secondary">
+                <span className="type-label text-[#9898A3]">
                   02 / ARCHITECTURE
                 </span>
               </div>
@@ -183,7 +183,7 @@ export function CraftBento() {
                 ZERO THROTTLE.
               </h2>
             </div>
-            <p className="body-copy max-w-[44ch] text-[15px] leading-relaxed text-secondary md:text-base">
+            <p className="body-copy max-w-[44ch] text-[15px] leading-relaxed text-[#9898A3] md:text-base">
               Conventional rigs throttle mid-render and scream in quiet rooms. SAXNU pairs a sealed dual-phase vapor chamber with 11.4mm milled billet aluminum.
             </p>
           </div>
@@ -236,7 +236,7 @@ export function CraftBento() {
                       {item.label}
                     </span>
                   </div>
-                  <p className="mt-1 font-mono text-[11px] text-secondary">
+                  <p className="mt-1 font-mono text-[11px] text-[#9898A3]">
                     {item.detail}
                   </p>
 
@@ -272,11 +272,17 @@ export function CraftBento() {
                   className="object-cover opacity-75 transition-opacity duration-500 group-hover:opacity-90"
                 />
               </div>
-              <div
-                aria-hidden="true"
-                className="absolute inset-0 bg-gradient-to-t from-[#050507] via-[#050507]/45 to-[#050507]/30"
-              />
             </div>
+
+            {/* Bottom-Up Contrast Scrim Over Chip Render */}
+            <div
+              aria-hidden="true"
+              className="pointer-events-none absolute inset-0 z-0"
+              style={{
+                background:
+                  "linear-gradient(to top, rgba(5,5,7,0.95) 0%, rgba(5,5,7,0.6) 45%, transparent 100%)",
+              }}
+            />
 
             <div className="relative z-10 flex items-center justify-between gap-3">
               <span className="type-label inline-flex items-center gap-2 rounded-full border border-white/15 bg-[#050507]/75 px-3 py-1 text-[11px] text-primary backdrop-blur-md">
@@ -292,7 +298,7 @@ export function CraftBento() {
               <h3 className="wordmark text-2xl leading-tight tracking-[0.06em] text-primary sm:text-3xl">
                 16-CORE MATRIX ENGINE
               </h3>
-              <p className="body-copy mt-3 max-w-[48ch] text-sm leading-relaxed text-secondary sm:text-[15px]">
+              <p className="body-copy mt-3 max-w-[48ch] text-sm leading-relaxed text-[#9898A3] sm:text-[15px]">
                 Twelve performance cores and four efficiency cores bonded straight to a vacuum-sealed copper vapor array for sustained 4.8 GHz peak clocks.
               </p>
               <div className="mt-5 flex flex-wrap gap-2 border-t border-white/10 pt-4">
@@ -312,7 +318,7 @@ export function CraftBento() {
             className="bento-card flex flex-col justify-between rounded-2xl p-6 sm:p-7 lg:col-span-5"
           >
             <div className="flex items-center justify-between gap-3">
-              <span className="type-label text-[11px] text-secondary">
+              <span className="type-label text-[11px] text-[#9898A3]">
                 ACOUSTICS // THERMAL
               </span>
               <span className="type-label text-[11px] text-crimson">
@@ -337,7 +343,7 @@ export function CraftBento() {
               </div>
             </div>
 
-            <p className="body-copy text-sm leading-relaxed text-secondary">
+            <p className="body-copy text-sm leading-relaxed text-[#9898A3]">
               Twin asymmetric blower fins stay completely parked during coding, compilation, and 4K timeline scrubbing.
             </p>
           </article>
@@ -348,7 +354,7 @@ export function CraftBento() {
             className="bento-card flex flex-col justify-between rounded-2xl p-6 sm:p-7 lg:col-span-5"
           >
             <div className="flex items-center justify-between gap-3">
-              <span className="type-label text-[11px] text-secondary">
+              <span className="type-label text-[11px] text-[#9898A3]">
                 POWER // SILICON-ANODE
               </span>
               <span className="type-label text-[11px] text-primary/80">
@@ -376,7 +382,7 @@ export function CraftBento() {
               </div>
             </div>
 
-            <p className="body-copy text-sm leading-relaxed text-secondary">
+            <p className="body-copy text-sm leading-relaxed text-[#9898A3]">
               Full workday unplugged with 50% rapid replenishment in 28 minutes over Thunderbolt 5 or MagCharge.
             </p>
           </article>
@@ -393,14 +399,14 @@ export function CraftBento() {
               <h3 className="mt-2.5 font-display text-2xl font-bold tracking-tight text-primary sm:text-3xl">
                 1,000,000:1 true obsidian contrast at 120Hz.
               </h3>
-              <p className="body-copy mt-2 text-sm leading-relaxed text-secondary">
+              <p className="body-copy mt-2 text-sm leading-relaxed text-[#9898A3]">
                 Dual-stack emissive OLED with 1,600 nits peak HDR output, 0.2ms pixel response, and factory Delta E below 0.8 across DCI-P3.
               </p>
             </div>
 
             <div className="grid shrink-0 grid-cols-3 gap-4 border-t border-white/[0.08] pt-4 lg:border-l lg:border-t-0 lg:pl-8 lg:pt-0">
               <div>
-                <span className="type-label block text-[10px] text-secondary">
+                <span className="type-label block text-[10px] text-[#9898A3]">
                   REFRESH
                 </span>
                 <span className="type-metric mt-1 block text-2xl text-primary sm:text-3xl">
@@ -408,7 +414,7 @@ export function CraftBento() {
                 </span>
               </div>
               <div>
-                <span className="type-label block text-[10px] text-secondary">
+                <span className="type-label block text-[10px] text-[#9898A3]">
                   PEAK HDR
                 </span>
                 <span className="type-metric mt-1 block text-2xl text-primary sm:text-3xl">
@@ -416,7 +422,7 @@ export function CraftBento() {
                 </span>
               </div>
               <div>
-                <span className="type-label block text-[10px] text-secondary">
+                <span className="type-label block text-[10px] text-[#9898A3]">
                   CALIBRATION
                 </span>
                 <span className="type-metric mt-1 block text-2xl text-primary sm:text-3xl">
@@ -435,7 +441,7 @@ export function CraftBento() {
                 <span className="font-mono text-xs text-crimson" aria-hidden="true">
                   +
                 </span>
-                <span className="type-label text-secondary">
+                <span className="type-label text-[#9898A3]">
                   03 / UNIBODY CRAFT
                 </span>
               </div>
@@ -443,7 +449,7 @@ export function CraftBento() {
                 CARVED FROM ONE BLOCK.
               </h2>
             </div>
-            <p className="body-copy max-w-[44ch] text-[15px] leading-relaxed text-secondary md:text-base">
+            <p className="body-copy max-w-[44ch] text-[15px] leading-relaxed text-[#9898A3] md:text-base">
               Five-axis CNC milling sculpts the palm rest, speaker grilles, and recessed scissor deck out of a single anodized billet.
             </p>
           </div>
@@ -490,7 +496,7 @@ export function CraftBento() {
                       {pin.label}
                     </span>
                   </div>
-                  <p className="mt-2 font-mono text-xs text-secondary">
+                  <p className="mt-2 font-mono text-xs text-[#9898A3]">
                     {pin.detail}
                   </p>
                 </div>

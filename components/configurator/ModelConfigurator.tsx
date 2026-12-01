@@ -160,7 +160,7 @@ export function ModelConfigurator({
       <div className="mb-8 flex flex-wrap items-center justify-between gap-4 border-b border-white/[0.08] pb-5">
         <Link
           href="/#lineup"
-          className="inline-flex min-h-[44px] items-center gap-2 rounded-full border border-white/10 bg-white/[0.03] px-4 py-2 text-xs font-medium text-secondary transition-colors duration-300 hover:border-white/25 hover:text-primary"
+          className="inline-flex min-h-[44px] items-center gap-2 rounded-full border border-white/10 bg-white/[0.03] px-4 py-2 text-xs font-medium text-[#9898A3] transition-colors duration-300 hover:border-white/25 hover:text-primary"
         >
           <ArrowLeft className="h-3.5 w-3.5" aria-hidden="true" />
           <span>Back to Lineup</span>
@@ -177,7 +177,7 @@ export function ModelConfigurator({
                 className={`type-label inline-flex min-h-[40px] items-center gap-2 rounded-full border px-3.5 py-2 text-[11px] transition-colors duration-300 ${
                   isCurrent
                     ? "border-crimson/55 bg-white/[0.08] text-primary"
-                    : "border-white/10 bg-white/[0.02] text-secondary hover:border-white/25 hover:text-primary"
+                    : "border-white/10 bg-white/[0.02] text-[#9898A3] hover:border-white/25 hover:text-primary"
                 }`}
               >
                 {isCurrent ? (
@@ -203,7 +203,7 @@ export function ModelConfigurator({
                 <span className="font-mono text-xs text-crimson" aria-hidden="true">
                   +
                 </span>
-                <span className="type-label text-[11px] text-secondary">
+                <span className="type-label text-[11px] text-[#9898A3]">
                   VIEW // {selectedView.label.toUpperCase()}
                 </span>
               </div>
@@ -254,7 +254,7 @@ export function ModelConfigurator({
                     className={`flex min-h-[44px] items-center justify-center gap-1.5 rounded-xl border px-2 py-2 text-[11px] font-medium transition-colors duration-300 sm:gap-2 sm:px-3 sm:text-xs ${
                       isSelected
                         ? "border-crimson/55 bg-white/[0.08] text-primary"
-                        : "border-white/10 bg-white/[0.02] text-secondary hover:border-white/25 hover:text-primary"
+                        : "border-white/10 bg-white/[0.02] text-[#9898A3] hover:border-white/25 hover:text-primary"
                     }`}
                   >
                     <span
@@ -273,7 +273,7 @@ export function ModelConfigurator({
           {/* Hardware Spec Telemetry Matrix */}
           <dl className="mt-4 grid grid-cols-2 gap-3 sm:grid-cols-4">
             <div className="rounded-xl border border-white/[0.08] bg-surface/70 p-3.5">
-              <dt className="type-label text-[10px] text-secondary">
+              <dt className="type-label text-[10px] text-[#9898A3]">
                 PROCESSOR
               </dt>
               <dd className="mt-1.5 font-mono text-xs font-medium text-primary">
@@ -281,13 +281,13 @@ export function ModelConfigurator({
               </dd>
             </div>
             <div className="rounded-xl border border-white/[0.08] bg-surface/70 p-3.5">
-              <dt className="type-label text-[10px] text-secondary">DISPLAY</dt>
+              <dt className="type-label text-[10px] text-[#9898A3]">DISPLAY</dt>
               <dd className="mt-1.5 font-mono text-xs font-medium text-primary">
                 {product.specs.display}
               </dd>
             </div>
             <div className="rounded-xl border border-white/[0.08] bg-surface/70 p-3.5">
-              <dt className="type-label text-[10px] text-secondary">
+              <dt className="type-label text-[10px] text-[#9898A3]">
                 BANDWIDTH
               </dt>
               <dd className="mt-1.5 font-mono text-xs font-medium text-primary">
@@ -295,7 +295,7 @@ export function ModelConfigurator({
               </dd>
             </div>
             <div className="rounded-xl border border-white/[0.08] bg-surface/70 p-3.5">
-              <dt className="type-label text-[10px] text-secondary">THERMAL</dt>
+              <dt className="type-label text-[10px] text-[#9898A3]">THERMAL</dt>
               <dd className="mt-1.5 font-mono text-xs font-medium text-primary">
                 {product.telemetry.thermals}
               </dd>
@@ -306,7 +306,7 @@ export function ModelConfigurator({
         {/* Right Column: Configuration Controls */}
         <div id="configurator-panel" className="scroll-mt-28 lg:col-span-5">
           <div className="flex flex-wrap items-center justify-between gap-3">
-            <span className="type-label text-[11px] text-secondary">
+            <span className="type-label text-[11px] text-[#9898A3]">
               CONFIGURE // {product.tag}
             </span>
             {product.flagship ? (
@@ -323,13 +323,13 @@ export function ModelConfigurator({
           <h1 className="wordmark mt-3 text-3xl leading-tight tracking-[0.06em] text-primary sm:text-4xl">
             SAXNU {shortModelName}
           </h1>
-          <p className="body-copy mt-3 text-[15px] leading-relaxed text-secondary">
+          <p className="body-copy mt-3 text-[15px] leading-relaxed text-[#9898A3]">
             {product.subtitle}
           </p>
 
           {/* Anodized Finish Selector */}
           <fieldset className="mt-8">
-            <legend className="type-label mb-3 text-[11px] text-secondary">
+            <legend className="type-label mb-3 text-[11px] text-[#9898A3]">
               01 / ANODIZED FINISH
             </legend>
             <div className="grid grid-cols-1 gap-2.5 sm:grid-cols-2">
@@ -341,7 +341,7 @@ export function ModelConfigurator({
                     className={`flex min-h-[48px] cursor-pointer items-center justify-between rounded-xl border px-4 py-3 transition-colors duration-300 has-[:focus-visible]:outline has-[:focus-visible]:outline-2 has-[:focus-visible]:outline-offset-2 has-[:focus-visible]:outline-primary ${
                       checked
                         ? "border-crimson/60 bg-white/[0.08] text-primary"
-                        : "border-white/10 bg-surface/70 text-secondary hover:border-white/25 hover:text-primary"
+                        : "border-white/10 bg-surface/70 text-[#9898A3] hover:border-white/25 hover:text-primary"
                     }`}
                   >
                     <input
@@ -363,7 +363,7 @@ export function ModelConfigurator({
                       />
                       <span>{option.label}</span>
                     </span>
-                    <span className="type-label text-[10px] text-secondary">
+                    <span className="type-label text-[10px] text-[#9898A3]">
                       INCLUDED
                     </span>
                   </label>
@@ -374,7 +374,7 @@ export function ModelConfigurator({
 
           {/* Unified RAM Selector (16GB / 32GB / 64GB) */}
           <fieldset className="mt-7">
-            <legend className="type-label mb-3 text-[11px] text-secondary">
+            <legend className="type-label mb-3 text-[11px] text-[#9898A3]">
               02 / UNIFIED MEMORY (RAM)
             </legend>
             <div className="space-y-2.5">
@@ -386,7 +386,7 @@ export function ModelConfigurator({
                     className={`flex min-h-[52px] cursor-pointer items-center justify-between rounded-xl border px-4 py-3 transition-colors duration-300 has-[:focus-visible]:outline has-[:focus-visible]:outline-2 has-[:focus-visible]:outline-offset-2 has-[:focus-visible]:outline-primary ${
                       checked
                         ? "border-crimson/60 bg-white/[0.08] text-primary"
-                        : "border-white/10 bg-surface/70 text-secondary hover:border-white/25 hover:text-primary"
+                        : "border-white/10 bg-surface/70 text-[#9898A3] hover:border-white/25 hover:text-primary"
                     }`}
                   >
                     <input
@@ -423,7 +423,7 @@ export function ModelConfigurator({
 
           {/* NVMe Storage Selector (512GB / 1TB / 2TB) */}
           <fieldset className="mt-7">
-            <legend className="type-label mb-3 text-[11px] text-secondary">
+            <legend className="type-label mb-3 text-[11px] text-[#9898A3]">
               03 / SOLID-STATE STORAGE
             </legend>
             <div className="space-y-2.5">
@@ -435,7 +435,7 @@ export function ModelConfigurator({
                     className={`flex min-h-[52px] cursor-pointer items-center justify-between rounded-xl border px-4 py-3 transition-colors duration-300 has-[:focus-visible]:outline has-[:focus-visible]:outline-2 has-[:focus-visible]:outline-offset-2 has-[:focus-visible]:outline-primary ${
                       checked
                         ? "border-crimson/60 bg-white/[0.08] text-primary"
-                        : "border-white/10 bg-surface/70 text-secondary hover:border-white/25 hover:text-primary"
+                        : "border-white/10 bg-surface/70 text-[#9898A3] hover:border-white/25 hover:text-primary"
                     }`}
                   >
                     <input
@@ -474,7 +474,7 @@ export function ModelConfigurator({
           <div className="glass-telemetry-card top-edge-specular mt-8 rounded-2xl p-5 sm:p-6">
             <div className="flex items-baseline justify-between gap-4">
               <div>
-                <span className="type-label block text-[10px] text-secondary">
+                <span className="type-label block text-[10px] text-[#9898A3]">
                   CONFIGURED TOTAL (INCL. GST)
                 </span>
                 <p
@@ -490,14 +490,14 @@ export function ModelConfigurator({
               </span>
             </div>
 
-            <div className="mt-4 space-y-2 border-t border-white/[0.08] pt-4 text-xs text-secondary">
+            <div className="mt-4 space-y-2 border-t border-white/[0.08] pt-4 text-xs text-[#9898A3]">
               <p className="flex items-center gap-2 text-primary/90">
                 <Truck className="h-3.5 w-3.5 text-crimson" aria-hidden="true" />
                 <span>{activeDelivery}</span>
               </p>
               <p className="flex items-center gap-2">
                 <ShieldCheck
-                  className="h-3.5 w-3.5 text-secondary"
+                  className="h-3.5 w-3.5 text-[#9898A3]"
                   aria-hidden="true"
                 />
                 <span>
@@ -543,7 +543,7 @@ export function ModelConfigurator({
             type="button"
             onClick={closeModal}
             aria-label="Close reservation dialog"
-            className="inline-flex min-h-[44px] min-w-[44px] items-center justify-center rounded-full border border-white/10 bg-white/[0.04] text-secondary transition-colors duration-300 hover:border-white/25 hover:text-primary"
+            className="inline-flex min-h-[44px] min-w-[44px] items-center justify-center rounded-full border border-white/10 bg-white/[0.04] text-[#9898A3] transition-colors duration-300 hover:border-white/25 hover:text-primary"
           >
             <X className="h-4 w-4" aria-hidden="true" />
           </button>
@@ -552,27 +552,27 @@ export function ModelConfigurator({
         {/* Selected Build Breakdown */}
         <dl className="mt-5 space-y-2 rounded-xl border border-white/[0.08] bg-white/[0.02] p-4 text-xs">
           <div className="flex items-center justify-between gap-4">
-            <dt className="type-label text-[10px] text-secondary">MACHINE</dt>
+            <dt className="type-label text-[10px] text-[#9898A3]">MACHINE</dt>
             <dd className="font-medium text-primary">{product.name}</dd>
           </div>
           <div className="flex items-center justify-between gap-4">
-            <dt className="type-label text-[10px] text-secondary">FINISH</dt>
+            <dt className="type-label text-[10px] text-[#9898A3]">FINISH</dt>
             <dd className="text-primary">{selectedColor?.label}</dd>
           </div>
           <div className="flex items-center justify-between gap-4">
-            <dt className="type-label text-[10px] text-secondary">MEMORY</dt>
+            <dt className="type-label text-[10px] text-[#9898A3]">MEMORY</dt>
             <dd className="text-primary">{selectedMemory?.label}</dd>
           </div>
           <div className="flex items-center justify-between gap-4">
-            <dt className="type-label text-[10px] text-secondary">STORAGE</dt>
+            <dt className="type-label text-[10px] text-[#9898A3]">STORAGE</dt>
             <dd className="text-primary">{selectedStorage?.label}</dd>
           </div>
           <div className="flex items-center justify-between gap-4">
-            <dt className="type-label text-[10px] text-secondary">DISPATCH</dt>
+            <dt className="type-label text-[10px] text-[#9898A3]">DISPATCH</dt>
             <dd className="text-primary">{activeDelivery}</dd>
           </div>
           <div className="flex items-center justify-between gap-4 border-t border-white/[0.08] pt-2.5">
-            <dt className="type-label text-[10px] text-secondary">TOTAL</dt>
+            <dt className="type-label text-[10px] text-[#9898A3]">TOTAL</dt>
             <dd className="type-metric text-lg text-primary">
               {formatINR(totalPrice)}
             </dd>
@@ -585,7 +585,7 @@ export function ModelConfigurator({
               <p className="type-label text-[11px] text-primary">
                 ALLOCATION CODE: {reservationCode}
               </p>
-              <p className="mt-2 text-sm leading-relaxed text-secondary">
+              <p className="mt-2 text-sm leading-relaxed text-[#9898A3]">
                 Build specification queued for{" "}
                 <span className="text-primary">{fullName.trim()}</span>.
                 Dispatch instructions sent to{" "}
@@ -606,7 +606,7 @@ export function ModelConfigurator({
             <div>
               <label
                 htmlFor={fullNameId}
-                className="type-label mb-1.5 block text-[11px] text-secondary"
+                className="type-label mb-1.5 block text-[11px] text-[#9898A3]"
               >
                 Full Name
               </label>
@@ -621,7 +621,7 @@ export function ModelConfigurator({
                 aria-invalid={Boolean(formErrors.name)}
                 aria-describedby={formErrors.name ? nameErrorId : undefined}
                 placeholder="Aarav Mehta"
-                className="min-h-[44px] w-full rounded-xl border border-white/15 bg-obsidian px-3.5 py-2.5 text-sm text-primary placeholder:text-secondary/50 focus-visible:border-primary"
+                className="min-h-[44px] w-full rounded-xl border border-white/15 bg-obsidian px-3.5 py-2.5 text-sm text-primary placeholder:text-[#9898A3] focus-visible:border-primary"
               />
               {formErrors.name ? (
                 <p id={nameErrorId} className="mt-1.5 text-xs text-crimson">
@@ -633,7 +633,7 @@ export function ModelConfigurator({
             <div>
               <label
                 htmlFor={emailId}
-                className="type-label mb-1.5 block text-[11px] text-secondary"
+                className="type-label mb-1.5 block text-[11px] text-[#9898A3]"
               >
                 Work or Personal Email
               </label>
@@ -648,7 +648,7 @@ export function ModelConfigurator({
                 aria-invalid={Boolean(formErrors.email)}
                 aria-describedby={formErrors.email ? emailErrorId : undefined}
                 placeholder="name@domain.com"
-                className="min-h-[44px] w-full rounded-xl border border-white/15 bg-obsidian px-3.5 py-2.5 text-sm text-primary placeholder:text-secondary/50 focus-visible:border-primary"
+                className="min-h-[44px] w-full rounded-xl border border-white/15 bg-obsidian px-3.5 py-2.5 text-sm text-primary placeholder:text-[#9898A3] focus-visible:border-primary"
               />
               {formErrors.email ? (
                 <p id={emailErrorId} className="mt-1.5 text-xs text-crimson">
@@ -661,7 +661,7 @@ export function ModelConfigurator({
               <button
                 type="button"
                 onClick={closeModal}
-                className="inline-flex min-h-[44px] items-center justify-center rounded-full border border-white/15 px-5 py-2.5 text-sm font-medium text-secondary transition-colors duration-300 hover:border-white/30 hover:text-primary"
+                className="inline-flex min-h-[44px] items-center justify-center rounded-full border border-white/15 px-5 py-2.5 text-sm font-medium text-[#9898A3] transition-colors duration-300 hover:border-white/30 hover:text-primary"
               >
                 Cancel
               </button>

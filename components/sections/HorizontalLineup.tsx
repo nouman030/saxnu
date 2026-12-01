@@ -19,6 +19,12 @@ const LINEUP_MILESTONES = [
   { slug: "studio-16", code: "03", label: "STUDIO 16" },
 ] as const;
 
+const LINEUP_SCALE_CLASSES: Record<string, string> = {
+  "air-13": "scale-[0.88]",
+  "pro-14": "scale-[0.96]",
+  "studio-16": "scale-[1.06]",
+};
+
 function LineupPanel({
   product,
   index,
@@ -28,6 +34,7 @@ function LineupPanel({
 }) {
   const shortTitle = product.name.replace("SAXNU ", "").toUpperCase();
   const panelCode = `0${index + 1}`;
+  const scaleClass = LINEUP_SCALE_CLASSES[product.slug] ?? "scale-[0.96]";
 
   return (
     <article
@@ -42,14 +49,14 @@ function LineupPanel({
               <span className="font-mono text-xs text-crimson" aria-hidden="true">
                 +
               </span>
-              <span className="type-label text-[11px] text-secondary">
+              <span className="type-label text-[11px] text-[#9898A3]">
                 {panelCode} / {product.tag}
               </span>
             </div>
             <h3 className="wordmark mt-3 text-[clamp(1.6rem,3.4vw,3.35rem)] leading-none tracking-[0.06em] text-primary">
               {shortTitle}
             </h3>
-            <p className="body-copy mt-2.5 max-w-[42ch] text-sm text-secondary md:text-[15px]">
+            <p className="body-copy mt-2.5 max-w-[42ch] text-sm text-[#9898A3] md:text-[15px]">
               {product.subtitle}
             </p>
           </div>
@@ -65,7 +72,7 @@ function LineupPanel({
               </span>
             </div>
           ) : (
-            <span className="type-label rounded-full border border-white/10 bg-white/[0.03] px-3 py-1.5 text-[11px] text-secondary">
+            <span className="type-label rounded-full border border-white/10 bg-white/[0.03] px-3 py-1.5 text-[11px] text-[#9898A3]">
               SERIES {panelCode}
             </span>
           )}
@@ -78,8 +85,7 @@ function LineupPanel({
             className="glow-crimson-core pointer-events-none absolute h-[58%] w-[55%] opacity-55 blur-3xl"
           />
           <div
-            className="relative flex w-full max-w-[740px] items-center justify-center transition-transform duration-500 ease-[cubic-bezier(0.22,1,0.36,1)]"
-            style={{ transform: `scale(${product.scaleFactor})` }}
+            className={`relative flex w-full max-w-[740px] items-center justify-center transition-transform duration-500 ease-[cubic-bezier(0.22,1,0.36,1)] ${scaleClass}`}
           >
             <Image
               src="/images/front-studio.webp"
@@ -107,7 +113,7 @@ function LineupPanel({
 
           <div className="flex flex-wrap items-center justify-between gap-5 lg:justify-end">
             <div className="text-left lg:text-right">
-              <span className="type-label block text-[10px] text-secondary">
+              <span className="type-label block text-[10px] text-[#9898A3]">
                 STARTING AT
               </span>
               <span className="type-metric mt-1 block text-2xl text-primary sm:text-3xl">
@@ -290,9 +296,9 @@ export function HorizontalLineup() {
             <span className="font-mono text-xs text-crimson" aria-hidden="true">
               +
             </span>
-            <h2 className="type-label text-secondary">04 / THE LINEUP</h2>
+            <h2 className="type-label text-[#9898A3]">04 / THE LINEUP</h2>
           </div>
-          <span className="type-label hidden text-[11px] text-secondary/75 sm:inline">
+          <span className="type-label hidden text-[11px] text-[#9898A3] sm:inline">
             SELECT CHASSIS · CNC AL-7075
           </span>
         </div>
@@ -331,7 +337,7 @@ export function HorizontalLineup() {
                       className={`flex min-h-[28px] items-center gap-2 transition-colors duration-300 ${
                         isActive
                           ? "text-primary"
-                          : "text-secondary hover:text-primary"
+                          : "text-[#9898A3] hover:text-primary"
                       } ${index === 1 ? "justify-center" : index === 2 ? "justify-end" : "justify-start"}`}
                     >
                       <span

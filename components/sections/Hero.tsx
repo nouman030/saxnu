@@ -43,8 +43,8 @@ export function Hero() {
           <Image
             src="/images/hero-laptop.png"
             alt="SAXNU Pro 14 flagship laptop in a three quarter view"
-            width={2752}
-            height={1536}
+            width={1540}
+            height={1175}
             priority
             sizes="(min-width: 768px) 56vw, 100vw"
             className="relative z-20 mx-auto h-auto w-full max-w-[760px] object-contain"

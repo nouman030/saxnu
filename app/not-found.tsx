@@ -15,7 +15,7 @@ export default function NotFound() {
         <h1 className="wordmark mt-4 text-3xl text-primary sm:text-5xl">
           CHASSIS NOT FOUND
         </h1>
-        <p className="body-copy mt-4 max-w-[44ch] text-base text-secondary">
+        <p className="body-copy mt-4 max-w-[44ch] text-base text-[#9898A3]">
           The requested machine configuration does not exist in the current SAXNU lineup.
         </p>
         <Link

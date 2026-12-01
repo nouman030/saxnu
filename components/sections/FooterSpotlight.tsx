@@ -62,14 +62,14 @@ export function FooterSpotlight() {
             <span className="font-mono text-xs text-crimson" aria-hidden="true">
               +
             </span>
-            <span className="type-label text-secondary">06 / ENTER SAXNU</span>
+            <span className="type-label text-[#9898A3]">06 / ENTER SAXNU</span>
           </div>
 
           <h2 className="heading-display mt-5 max-w-[14ch] text-[clamp(2.5rem,6vw,5.5rem)] uppercase text-primary">
             BUILD YOUR SAXNU.
           </h2>
 
-          <p className="body-copy mt-5 max-w-[54ch] text-sm leading-relaxed text-secondary sm:text-base">
+          <p className="body-copy mt-5 max-w-[54ch] text-sm leading-relaxed text-[#9898A3] sm:text-base">
             3-year hardware warranty · 14-day risk-free trial · Ships within 48 hours across India.
           </p>
 
@@ -107,7 +107,7 @@ export function FooterSpotlight() {
                       <li key={link.label}>
                         <Link
                           href={link.href}
-                          className="inline-flex min-h-[32px] items-center text-sm text-secondary transition-colors duration-300 hover:text-primary"
+                          className="inline-flex min-h-[32px] items-center text-sm text-[#9898A3] transition-colors duration-300 hover:text-primary"
                         >
                           {link.label}
                         </Link>
@@ -117,7 +117,7 @@ export function FooterSpotlight() {
                 ) : (
                   <ul className="mt-4 space-y-2.5">
                     {column.items.map((item) => (
-                      <li key={item} className="text-sm text-secondary">
+                      <li key={item} className="text-sm text-[#9898A3]">
                         {item}
                       </li>
                     ))}
@@ -128,10 +128,10 @@ export function FooterSpotlight() {
           </div>
 
           <div className="mt-14 flex flex-col justify-between gap-4 border-t border-white/[0.08] py-6 sm:flex-row sm:items-center">
-            <p className="type-label text-[11px] text-secondary">
+            <p className="type-label text-[11px] text-[#9898A3]">
               © 2026 SAXNU · PRECISION COMPUTE SYSTEMS
             </p>
-            <p className="type-label text-[11px] text-secondary/80">
+            <p className="type-label text-[11px] text-[#9898A3]">
               INDIRANAGAR, BENGALURU · ALL PRICES IN INR INCL. GST
             </p>
           </div>

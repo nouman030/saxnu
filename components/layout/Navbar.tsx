@@ -116,7 +116,7 @@ export function Navbar() {
                     className={`inline-flex min-h-[38px] items-center gap-2 rounded-full px-3.5 py-2 text-[13px] font-medium tracking-tight transition-colors duration-300 ease-[cubic-bezier(0.22,1,0.36,1)] ${
                       isActive
                         ? "bg-white/[0.07] text-primary"
-                        : "text-secondary hover:bg-white/[0.04] hover:text-primary"
+                        : "text-[#9898A3] hover:bg-white/[0.04] hover:text-primary"
                     }`}
                   >
                     <span
@@ -144,7 +144,7 @@ export function Navbar() {
             aria-label={
               menuOpen ? "Close navigation menu" : "Open navigation menu"
             }
-            className="inline-flex min-h-[44px] min-w-[44px] items-center justify-center rounded-full text-secondary transition-colors duration-300 hover:bg-white/[0.06] hover:text-primary md:hidden"
+            className="inline-flex min-h-[44px] min-w-[44px] items-center justify-center rounded-full text-[#9898A3] transition-colors duration-300 hover:bg-white/[0.06] hover:text-primary md:hidden"
           >
             {menuOpen ? (
               <X className="h-4 w-4" aria-hidden="true" />
@@ -170,11 +170,11 @@ export function Navbar() {
                     className={`flex min-h-[44px] items-center justify-between rounded-xl px-4 py-2.5 text-sm font-medium transition-colors duration-300 ${
                       isActive
                         ? "bg-white/[0.08] text-primary"
-                        : "text-secondary hover:bg-white/[0.04] hover:text-primary"
+                        : "text-[#9898A3] hover:bg-white/[0.04] hover:text-primary"
                     }`}
                   >
                     <span>{link.label}</span>
-                    <span className="type-label text-[11px] text-muted">
+                    <span className="type-label text-[11px] text-[#9898A3]">
                       0{index + 1}
                     </span>
                   </Link>
